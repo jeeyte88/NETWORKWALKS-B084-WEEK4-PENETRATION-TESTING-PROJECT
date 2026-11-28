@@ -6,7 +6,7 @@
 **Full Black-Box Engagement | B084 Cybersecurity Internship (Networkwalks)**
 
 
-| | |
+
 |---|---|
 | **Pentester** | Abdikani Mohamud Jeite |
 | **Program / Batch** | B084 – Networkwalks Cybersecurity Internship |
