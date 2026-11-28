@@ -5,8 +5,9 @@
 
 **Full Black-Box Engagement | B084 Cybersecurity Internship (Networkwalks)**
 
+📄 [Download the full report (PDF)](NETWORKWALKS-B084-WEEK4-PENETRATION-TESTING-PROJECT.pdf)
 
-
+| | |
 |---|---|
 | **Pentester** | Abdikani Mohamud Jeite |
 | **Program / Batch** | B084 – Networkwalks Cybersecurity Internship |
@@ -167,22 +168,22 @@ Browsing into the exposed `reports/` directory and `portal.php` endpoint surface
 
 ### Evidence
 
-![DNS dig lookup](screenshots/01-dns-dig-lookup.jpg)
+![DNS dig lookup](01-dns-dig-lookup.jpg)
 *`dig` output confirming DNS A-record resolution.*
 
-![WHOIS, curl headers, and WhatWeb output](screenshots/02-whois-curl-whatweb.jpg)
+![WHOIS, curl headers, and WhatWeb output](02-whois-curl-whatweb.jpg)
 *`whois` output confirming registrar, dates, and DNSSEC status; `curl -I` confirming the 301 redirect and LiteSpeed server header; `whatweb` output.*
 
-![curl verbose, robots.txt and sitemap.xml](screenshots/03-curl-verbose-robots-sitemap.jpg)
+![curl verbose, robots.txt and sitemap.xml](03-curl-verbose-robots-sitemap.jpg)
 *TLS/certificate detail from `curl -v`, plus the disclosed `robots.txt` (showing `/old/`) and `sitemap.xml`.*
 
-![Patient portal login and exposed directory listing](screenshots/04-patient-portal-login-dirlisting.jpg)
+![Patient portal login and exposed directory listing](04-patient-portal-login-dirlisting.jpg)
 *Patient Portal login page, the exposed `/patient/` directory listing, and a failed login attempt.*
 
-![Patient lab reports download page](screenshots/05-patient-lab-reports-page.jpg)
+![Patient lab reports download page](05-patient-lab-reports-page.jpg)
 *"My lab reports" page listing the three password-protected PDFs available for download.*
 
-![Downloaded PDFs and login page zoom](screenshots/06-downloaded-pdfs-login-zoom.jpg)
+![Downloaded PDFs and login page zoom](06-downloaded-pdfs-login-zoom.jpg)
 *File explorer showing the three downloaded encrypted PDF reports.*
 
 ---
@@ -233,22 +234,22 @@ Each report was a confidential "Pathology Laboratory Report" marked **CONFIDENTI
 
 ### 6. Evidence
 
-![patient_report_1.pdf cracked password](screenshots/07-pdf1-cracked-password.jpg)
+![patient_report_1.pdf cracked password](07-pdf1-cracked-password.jpg)
 *Password-auditing session showing `123456` matched for `patient_report_1.pdf`.*
 
-![patient_report_1.pdf hash calculator and opened report](screenshots/08-pdf1-hash-calculator-opened.jpg)
+![patient_report_1.pdf hash calculator and opened report](08-pdf1-hash-calculator-opened.jpg)
 *Hash Calculator output for `patient_report_1.pdf` and the successfully decrypted pathology report.*
 
-![patient_report_2.pdf cracked password and hash](screenshots/09-pdf2-cracked-password-hash.jpg)
+![patient_report_2.pdf cracked password and hash](09-pdf2-cracked-password-hash.jpg)
 *Password-auditing session showing `password` matched, and the Hash Calculator output for `patient_report_2.pdf`.*
 
-![patient_report_2.pdf opened report](screenshots/10-pdf2-opened-report.jpg)
+![patient_report_2.pdf opened report](10-pdf2-opened-report.jpg)
 *The successfully decrypted pathology report for `patient_report_2.pdf`.*
 
-![patient_report_3.pdf cracking attempts](screenshots/11-pdf3-cracking-attempts.jpg)
+![patient_report_3.pdf cracking attempts](11-pdf3-cracking-attempts.jpg)
 *Password-auditing session in progress, then successful match of `!@#$%^&` for `patient_report_3.pdf`.*
 
-![patient_report_3.pdf hash calculator and opened report](screenshots/12-pdf3-hash-calculator-opened.jpg)
+![patient_report_3.pdf hash calculator and opened report](12-pdf3-hash-calculator-opened.jpg)
 *Hash Calculator output for `patient_report_3.pdf` and the successfully decrypted pathology report.*
 
 ### 7. Conclusion
@@ -319,10 +320,10 @@ The records included shareholder ownership information and classifications, incl
 | 2 | SQL database backup showing the structure and records of the `shareholders` table. |
 | 3 | SQL database backup showing the structure and records of the `staff` table, including salary-related fields. |
 
-![Exposed /old/ directory and shareholders table dump](screenshots/13-old-directory-shareholders-dump.jpg)
+![Exposed /old/ directory and shareholders table dump](13-old-directory-shareholders-dump.jpg)
 *Directory listing of `/old/` exposing `mediroza_db_backup_2019.sql`, and the `shareholders` table structure and records from the SQL dump.*
 
-![Staff table dump](screenshots/14-staff-table-dump.jpg)
+![Staff table dump](14-staff-table-dump.jpg)
 *The `staff` table structure and records from the SQL dump, including salary-related fields.*
 
 The screenshots demonstrate the presence of the database backup and the confidential information stored within its tables. **Personal identifiers and individual financial details have been redacted in this report.**
@@ -398,7 +399,7 @@ These findings demonstrate the potential impact of improperly securing database 
 | **Medium Likelihood** | Low | Medium | High |
 | **Low Likelihood** | Note | Low | Medium |
 
-![Risk rating matrix](screenshots/15-risk-rating-matrix.jpg)
+![Risk rating matrix](15-risk-rating-matrix.jpg)
 *Risk evaluation criteria matrix as used in the assessment.*
 
 ### Risk Summary Table
