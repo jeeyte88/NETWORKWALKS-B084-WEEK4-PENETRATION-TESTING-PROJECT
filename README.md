@@ -444,7 +444,7 @@ This practical exercise provided valuable hands-on experience in reconnaissance,
 
 **Abdikani Mohamud Jeite**
 Cybersecurity Student | Student ID: B084
-🔗 LinkedIn: [Insert your LinkedIn profile URL](https://www.linkedin.com/in/your-profile)
+🔗 LinkedIn:(https://lnkd.in/p/ed2GpNBu)
 
 ## 📌 Project Information
 
